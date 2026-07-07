@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GT Home Improvements | Custom Homes, New Construction & Remodeling in Rockport, TX</title>
+<meta name="description" content="GT Home Improvements builds custom homes, new construction, remodels, metal buildings and barndominiums across Rockport, Fulton & the Texas Coastal Bend. BBB A+ Accredited. Call 361-205-4910 for a free quote." />
+<meta name="theme-color" content="#0E1418" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="GT Home Improvements | Custom Homes & Remodeling in Rockport, TX" />
+<meta property="og:description" content="Coastal Bend custom homes, new construction & remodeling done right. BBB A+ Accredited. Free quotes — call 361-205-4910." />
+<meta property="og:image" content="assets/logo.jpg" />
+
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "G. T. Home Improvements, LLC",
+  "image": "assets/logo.jpg",
+  "telephone": "+1-361-205-4910",
+  "email": "ray@gthi.net",
+  "url": "",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rockport",
+    "addressRegion": "TX",
+    "postalCode": "78382",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Rockport, TX", "Fulton, TX", "Aransas County, TX", "Texas Coastal Bend"],
+  "description": "Locally owned construction and contracting company providing custom homes, new construction, remodeling, metal buildings and barndominiums.",
+  "founder": "Raymond Lafreniere",
+  "foundingDate": "2022-07-26",
+  "priceRange": "$$"
+}
+</script>
+
+<style>
+  :root{
+    --ink:#0E1418;          /* near-black, logo bg */
+    --ink-2:#141E24;        /* charcoal panel */
+    --ink-3:#1C2A32;        /* lifted panel */
+    --steel:#C9D2D6;        /* brushed steel text */
+    --steel-dim:#8B989F;    /* muted steel */
+    --sand:#F5F1E9;         /* warm off-white */
+    --sand-2:#EAE3D6;       /* sand border */
+    --amber:#E8A33D;        /* build accent */
+    --amber-dk:#C9842A;
+    --teal:#2C8A8C;         /* gulf water accent */
+    --line:rgba(201,210,214,.14);
+    --shadow:0 18px 50px -18px rgba(0,0,0,.55);
+    --radius:14px;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--ink);background:var(--sand);
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.display{font-family:'Oswald',sans-serif;font-weight:600;line-height:1.05;letter-spacing:.5px;text-transform:uppercase}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .eyebrow{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:600;color:var(--amber)}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;font-family:'Oswald',sans-serif;
+    text-transform:uppercase;letter-spacing:1px;font-weight:600;font-size:15px;
+    padding:15px 26px;border-radius:10px;cursor:pointer;border:none;transition:.2s;
+  }
+  .btn-amber{background:var(--amber);color:#1a1206;box-shadow:0 10px 24px -10px rgba(232,163,61,.7)}
+  .btn-amber:hover{background:#f2b154;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--sand);border:1.5px solid rgba(201,210,214,.4)}
+  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+  .btn-dark{background:var(--ink);color:var(--sand)}
+  .btn-dark:hover{background:var(--ink-3)}
+
+  /* ===== Top bar ===== */
+  .topbar{background:var(--ink);color:var(--steel-dim);font-size:13.5px;border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+  .topbar a{color:var(--steel);font-weight:600}
+  .topbar .badge{display:inline-flex;align-items:center;gap:7px;color:var(--amber);font-weight:700;letter-spacing:.5px}
+  .topbar .dot{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 3px rgba(44,138,140,.25)}
+
+  /* ===== Nav ===== */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(14,20,24,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(201,210,214,.25);object-fit:cover}
+  .brand b{font-family:'Oswald',sans-serif;color:var(--sand);font-size:19px;letter-spacing:1px;text-transform:uppercase;line-height:1}
+  .brand span{display:block;font-family:'Inter';font-size:11px;letter-spacing:2px;color:var(--steel-dim);text-transform:uppercase;font-weight:600;margin-top:3px}
+  .navlinks{display:flex;gap:26px;align-items:center}
+  .navlinks a{color:var(--steel);font-size:14.5px;font-weight:500;transition:.15s}
+  .navlinks a:hover{color:var(--amber)}
+  .nav .cta-phone{display:inline-flex;align-items:center;gap:8px;color:var(--sand);font-family:'Oswald';font-size:18px;letter-spacing:.5px}
+  .nav .cta-phone svg{fill:var(--amber)}
+  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px}
+  .burger span{width:26px;height:2.5px;background:var(--sand);border-radius:2px}
+
+  /* ===== Hero ===== */
+  .hero{position:relative;color:var(--sand);overflow:hidden;
+    background:#0a0f12 url('assets/hero-coastal-dusk.jpg') center 38% / cover no-repeat;}
+  .hero::before{content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(90deg, rgba(8,12,14,.94) 0%, rgba(8,12,14,.82) 42%, rgba(8,12,14,.55) 100%),
+      linear-gradient(0deg, rgba(8,12,14,.9) 0%, transparent 45%),
+      radial-gradient(700px 500px at 12% 110%, rgba(232,163,61,.16), transparent 55%);
+  }
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding-top:74px;padding-bottom:84px}
+  .hero h1{font-size:clamp(40px,5.6vw,68px);color:var(--sand);font-weight:700}
+  .hero h1 em{font-style:normal;color:var(--amber)}
+  .hero p.lede{font-size:18.5px;color:var(--steel);margin:22px 0 30px;max-width:540px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .trust-strip{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:26px;border-top:1px solid var(--line)}
+  .trust-item{display:flex;align-items:center;gap:10px}
+  .trust-item svg{fill:var(--amber);flex-shrink:0}
+  .trust-item b{font-family:'Oswald';font-size:22px;color:var(--sand);display:block;line-height:1}
+  .trust-item small{font-size:12px;letter-spacing:1px;color:var(--steel-dim);text-transform:uppercase}
+
+  /* hero card */
+  .hero-card{background:linear-gradient(160deg,var(--ink-3),var(--ink-2));border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow)}
+  .hero-card .logo-wrap{display:flex;justify-content:center;margin-bottom:18px}
+  .hero-card .logo-wrap img{width:172px;height:172px;border-radius:50%;border:2px solid rgba(201,210,214,.25)}
+  .hero-card h3{color:var(--sand);text-align:center;font-size:19px;letter-spacing:1px}
+  .hero-card .sub{text-align:center;color:var(--steel-dim);font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-top:5px}
+  .mini-form{margin-top:22px;display:grid;gap:11px}
+  .mini-form input,.mini-form select{width:100%;padding:13px 15px;border-radius:10px;border:1px solid rgba(201,210,214,.2);background:rgba(14,20,24,.6);color:var(--sand);font-family:'Inter';font-size:14.5px}
+  .mini-form input::placeholder{color:var(--steel-dim)}
+  .mini-form select{color:var(--steel-dim)}
+  .mini-form .btn{justify-content:center;width:100%}
+  .mini-form .fineprint{font-size:11.5px;color:var(--steel-dim);text-align:center;line-height:1.5}
+
+  /* ===== Section base ===== */
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 50px}
+  .sec-head h2{font-size:clamp(30px,3.6vw,44px);margin:12px 0 14px;color:var(--ink)}
+  .sec-head p{color:#5a6166;font-size:17px}
+  .dark{background:var(--ink);color:var(--sand)}
+  .dark .sec-head h2{color:var(--sand)}
+  .dark .sec-head p{color:var(--steel)}
+
+  /* ===== Services ===== */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{background:#fff;border:1px solid var(--sand-2);border-radius:var(--radius);padding:30px;transition:.22s;position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--amber);transition:.25s}
+  .svc:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#dcd3c2}
+  .svc:hover::after{width:100%}
+  .svc .ic{width:54px;height:54px;border-radius:12px;background:linear-gradient(160deg,var(--ink),var(--ink-3));display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .svc .ic svg{fill:var(--amber)}
+  .svc h3{font-size:21px;color:var(--ink);margin-bottom:9px}
+  .svc p{color:#5a6166;font-size:15px}
+
+  /* ===== Why ===== */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .why-list{display:grid;gap:22px}
+  .why-item{display:flex;gap:16px}
+  .why-item .num{font-family:'Oswald';font-size:15px;color:#1a1206;background:var(--amber);width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:700}
+  .why-item h4{font-size:18px;color:var(--sand);margin-bottom:4px;letter-spacing:.5px}
+  .why-item p{color:var(--steel);font-size:14.5px}
+  .why-visual{background:linear-gradient(160deg,var(--ink-2),var(--ink-3));border:1px solid var(--line);border-radius:18px;padding:36px;text-align:center}
+  .why-visual .big{font-family:'Oswald';font-size:64px;color:var(--amber);line-height:1}
+  .why-visual .big-label{text-transform:uppercase;letter-spacing:2px;font-size:13px;color:var(--steel-dim);margin-top:6px}
+  .why-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px;text-align:left}
+  .why-stats div{background:rgba(14,20,24,.5);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .why-stats b{font-family:'Oswald';font-size:26px;color:var(--sand);display:block}
+  .why-stats small{font-size:12px;letter-spacing:1px;color:var(--steel-dim);text-transform:uppercase}
+
+  /* ===== Process ===== */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--sand-2);border-radius:var(--radius);padding:28px 24px;position:relative}
+  .step .n{font-family:'Oswald';font-size:46px;color:var(--sand-2);line-height:1;margin-bottom:8px}
+  .step h4{font-size:18px;color:var(--ink);margin-bottom:8px}
+  .step p{font-size:14.5px;color:#5a6166}
+
+  /* ===== Service area ===== */
+  .area{background:linear-gradient(165deg,var(--ink-2),var(--ink));border-radius:18px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;border:1px solid var(--line)}
+  .area h2{color:var(--sand);font-size:34px;margin-bottom:14px}
+  .area p{color:var(--steel);margin-bottom:22px}
+  .area-chips{display:flex;flex-wrap:wrap;gap:10px}
+  .area-chips span{background:rgba(44,138,140,.14);border:1px solid rgba(44,138,140,.4);color:#8fd6d7;padding:9px 16px;border-radius:30px;font-size:14px;font-weight:600}
+
+  /* ===== Reviews ===== */
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{background:#fff;border:1px solid var(--sand-2);border-radius:var(--radius);padding:28px}
+  .stars{color:var(--amber);font-size:18px;letter-spacing:2px;margin-bottom:14px}
+  .rev p{font-size:15px;color:#3c4348;font-style:italic}
+  .rev .who{margin-top:18px;display:flex;align-items:center;gap:12px}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(160deg,var(--teal),var(--ink-3));display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Oswald';font-size:17px}
+  .rev .who b{font-size:15px;display:block;color:var(--ink)}
+  .rev .who small{color:var(--steel-dim);font-size:12.5px}
+
+  /* ===== Gallery ===== */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gphoto{position:relative;border-radius:var(--radius);overflow:hidden;cursor:pointer;margin:0;background:var(--ink);aspect-ratio:4/5}
+  .gphoto img{width:100%;height:100%;object-fit:cover;transition:.4s;display:block}
+  .gphoto:hover img{transform:scale(1.07)}
+  .gphoto figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:#fff;font-family:'Oswald';font-size:14px;letter-spacing:.5px;text-transform:uppercase;background:linear-gradient(transparent,rgba(10,15,18,.85));opacity:0;transform:translateY(8px);transition:.25s}
+  .gphoto:hover figcaption{opacity:1;transform:translateY(0)}
+  .gphoto::after{content:"⤢";position:absolute;top:10px;right:12px;color:#fff;font-size:16px;opacity:0;transition:.25s}
+  .gphoto:hover::after{opacity:.85}
+
+  /* ===== Featured project ===== */
+  .featured{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .featured-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .featured-imgs img{width:100%;height:300px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line)}
+  .featured-imgs img:first-child{margin-top:26px}
+  .featured-text h2{color:var(--sand);font-size:clamp(28px,3.4vw,40px);margin:12px 0 18px}
+  .featured-text p{color:var(--steel);font-size:16px;margin-bottom:14px;font-style:italic}
+  .featured-text .attrib{color:var(--amber);font-family:'Oswald';letter-spacing:1px;font-style:normal;text-transform:uppercase;font-size:14px;margin:6px 0 24px}
+
+  /* ===== Lightbox ===== */
+  .lb{position:fixed;inset:0;background:rgba(8,12,14,.94);z-index:200;display:none;align-items:center;justify-content:center;padding:30px}
+  .lb.open{display:flex}
+  .lb img{max-width:92vw;max-height:82vh;border-radius:10px;box-shadow:0 30px 80px -20px #000}
+  .lb .cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#fff;font-family:'Oswald';letter-spacing:1px;text-transform:uppercase;font-size:15px}
+  .lb .x{position:absolute;top:20px;right:26px;color:#fff;font-size:34px;cursor:pointer;line-height:1;background:none;border:none}
+  .lb .nav-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);border:none;color:#fff;font-size:30px;width:52px;height:52px;border-radius:50%;cursor:pointer}
+  .lb .prev{left:20px}.lb .next{right:20px}
+
+  /* ===== CTA + Form ===== */
+  .cta-band{background:linear-gradient(120deg,var(--amber),var(--amber-dk));color:#1a1206;text-align:center;border-radius:18px;padding:54px 30px}
+  .cta-band h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
+  .cta-band p{font-size:18px;max-width:560px;margin:0 auto 26px;font-weight:500}
+  .cta-band .btn-dark{font-size:17px;padding:16px 34px}
+
+  .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:start}
+  .contact-info h2{color:var(--sand);font-size:34px;margin-bottom:16px}
+  .contact-info p{color:var(--steel);margin-bottom:26px}
+  .ci-item{display:flex;gap:14px;align-items:center;margin-bottom:20px}
+  .ci-item .ic{width:46px;height:46px;border-radius:11px;background:var(--ink-3);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .ci-item .ic svg{fill:var(--amber)}
+  .ci-item b{color:var(--sand);font-family:'Oswald';font-size:17px;letter-spacing:.5px;display:block}
+  .ci-item small{color:var(--steel-dim);font-size:13px}
+  .form-card{background:#fff;border-radius:18px;padding:34px;box-shadow:var(--shadow)}
+  .form-card h3{color:var(--ink);font-size:22px;margin-bottom:6px}
+  .form-card .fsub{color:#5a6166;font-size:14.5px;margin-bottom:22px}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--sand-2);border-radius:10px;font-family:'Inter';font-size:14.5px;color:var(--ink);background:var(--sand)}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--amber);background:#fff}
+  .field textarea{resize:vertical;min-height:96px}
+  .form-card .btn{width:100%;justify-content:center;font-size:16px;margin-top:6px}
+  .form-card .fineprint{font-size:12px;color:var(--steel-dim);text-align:center;margin-top:12px}
+
+  /* ===== Footer ===== */
+  footer{background:#0a0f12;color:var(--steel-dim);padding:54px 0 26px;border-top:1px solid var(--line)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:36px}
+  .foot-brand img{width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(201,210,214,.2);margin-bottom:14px}
+  .foot-brand p{font-size:14px;max-width:320px}
+  footer h5{font-family:'Oswald';color:var(--sand);font-size:15px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer ul a{font-size:14px;color:var(--steel-dim);transition:.15s}
+  footer ul a:hover{color:var(--amber)}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
+  .foot-bottom .bbb{color:var(--amber);font-weight:700;letter-spacing:.5px}
+
+  /* ===== Sticky mobile call bar ===== */
+  .callbar{display:none}
+
+  /* ===== Responsive ===== */
+  @media(max-width:940px){
+    .hero{background-position:center 30%}
+    .hero::before{background:linear-gradient(180deg, rgba(8,12,14,.88) 0%, rgba(8,12,14,.7) 55%, rgba(8,12,14,.92) 100%)}
+    .hero .wrap{grid-template-columns:1fr;padding-top:54px;padding-bottom:60px}
+    .hero-card{max-width:460px}
+    .svc-grid,.rev-grid,.steps{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .why-grid,.area,.contact-grid,.foot-grid,.featured{grid-template-columns:1fr}
+    .featured-imgs img:first-child{margin-top:0}
+    .navlinks{display:none}
+    .nav .cta-phone{display:none}
+    .burger{display:flex}
+    .navlinks.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--ink);padding:20px 22px;gap:16px;border-bottom:1px solid var(--line)}
+  }
+  @media(max-width:600px){
+    section{padding:60px 0}
+    .svc-grid,.rev-grid,.steps{grid-template-columns:1fr}
+    .gallery{grid-template-columns:1fr 1fr;gap:10px}
+    .frow{grid-template-columns:1fr}
+    .area,.form-card,.cta-band{padding:30px 22px}
+    .foot-bottom{justify-content:center;text-align:center}
+    .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60}
+    .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:15px;font-family:'Oswald';text-transform:uppercase;letter-spacing:1px;font-size:15px}
+    .callbar .c1{background:var(--amber);color:#1a1206}
+    .callbar .c2{background:var(--ink-3);color:var(--sand)}
+    body{padding-bottom:54px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Top bar ===== -->
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot"></span> Locally Owned • Serving Rockport &amp; the Coastal Bend</span>
+    <span class="badge">★ BBB A+ Accredited &nbsp;|&nbsp; <a href="tel:13612054910">(361) 205-4910</a></span>
+  </div>
+</div>
+
+<!-- ===== Nav ===== -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="assets/logo.jpg" alt="GT Home Improvements logo" />
+      <div><b>GT Home Improvements</b><span>Rockport, Texas</span></div>
+    </a>
+    <nav class="navlinks" id="menu">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#why">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#area">Service Area</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="btn btn-amber" style="padding:11px 20px">Free Quote</a>
+    </nav>
+    <a href="tel:13612054910" class="cta-phone">
+      <svg width="18" height="18" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.1 2.2z"/></svg>
+      (361) 205-4910
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Custom Homes • New Construction • Remodeling</span>
+      <h1>Built for the <em>Coastal Bend.</em><br>Crafted to Last.</h1>
+      <p class="lede">From custom waterfront homes to full remodels, metal buildings and barndominiums — GT Home Improvements delivers honest craftsmanship and clear communication on every Rockport-area build.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-amber">Get Your Free Quote</a>
+        <a href="tel:13612054910" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.1 2.2z"/></svg>
+          Call (361) 205-4910
+        </a>
+      </div>
+      <div class="trust-strip">
+        <div class="trust-item">
+          <svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+          <div><b>A+</b><small>BBB Accredited</small></div>
+        </div>
+        <div class="trust-item">
+          <svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 1l9 4v6c0 5.2-3.6 9.7-9 11-5.4-1.3-9-5.8-9-11V5l9-4zm-1 14l6-6-1.4-1.4L11 12.2 8.4 9.6 7 11l4 4z"/></svg>
+          <div><b>Licensed</b><small>&amp; Insured</small></div>
+        </div>
+        <div class="trust-item">
+          <svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+          <div><b>Local</b><small>Rockport &amp; Fulton</small></div>
+        </div>
+        <div class="trust-item">
+          <svg width="26" height="26" viewBox="0 0 24 24"><path d="M3 13h2v8H3v-8zm4-6h2v14H7V7zm4 3h2v11h-2V10zm4-7h2v18h-2V3zm4 9h2v9h-2v-9z"/></svg>
+          <div><b>Est. 2022</b><small>Family Owned</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero quote card -->
+    <aside class="hero-card">
+      <div class="logo-wrap"><img src="assets/logo.jpg" alt="GT Home Improvements" /></div>
+      <h3>Start Your Project</h3>
+      <p class="sub">Free, No-Pressure Estimate</p>
+      <form name="quote-hero" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class="mini-form">
+        <input type="hidden" name="form-name" value="quote-hero" />
+        <input type="hidden" name="source" value="GT Home Improvements - Hero Form" />
+        <p style="display:none"><label>Don't fill this out: <input name="bot-field" /></label></p>
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="tel" name="phone" placeholder="Phone number" required />
+        <select name="project_type" required>
+          <option value="" disabled selected>What can we build for you?</option>
+          <option>Custom Home</option>
+          <option>New Construction</option>
+          <option>Remodel / Renovation</option>
+          <option>Metal Building</option>
+          <option>Barndominium</option>
+          <option>Other</option>
+        </select>
+        <button type="submit" class="btn btn-amber">Request My Free Quote</button>
+        <p class="fineprint">We'll reply within 1 business day. No spam, ever.</p>
+      </form>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What We Build</span>
+      <h2>One Local Team, Every Phase of Your Build</h2>
+      <p>Whether you're dreaming up a custom coastal home or modernizing a kitchen, we handle it with the same attention to detail and respect for your home.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-5h2v5h6v-8h3L12 3z"/></svg></div>
+        <h3>Custom Homes</h3>
+        <p>Your vision, built from the ground up. We guide you from blueprint to keys with craftsmanship made for the Gulf Coast climate.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M3 21h18v-2H3v2zM5 17h2v-6H5v6zm4 0h2V7H9v10zm4 0h2v-8h-2v8zm4 0h2v-4h-2v4zM4 5l8-3 8 3v2H4V5z"/></svg></div>
+        <h3>New Construction</h3>
+        <p>Ground-up residential builds managed start to finish — on schedule, on budget, and to code.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M21 6l-3-3-2 2 3 3 2-2zM3 17v4h4l11-11-4-4L3 17zm3.8 2H5v-1.8l8.1-8.1 1.8 1.8L6.8 19z"/></svg></div>
+        <h3>Remodels &amp; Renovations</h3>
+        <p>Kitchens, baths, additions and whole-home updates that add comfort, function and lasting value.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2L2 7v2h20V7L12 2zM4 11v8H3v2h18v-2h-1v-8h-2v8h-3v-8h-2v8h-2v-8H9v8H6v-8H4z"/></svg></div>
+        <h3>Metal Buildings</h3>
+        <p>Durable steel structures — workshops, garages and storage built to stand up to coastal weather.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 3L3 10h2v10h5v-6h4v6h5V10h2L12 3zm0 9a2 2 0 110-4 2 2 0 010 4z"/></svg></div>
+        <h3>Barndominiums</h3>
+        <p>The best of both worlds — open, rugged living spaces with the durability of a barn and the comfort of a custom home.</p>
+      </div>
+      <div class="svc" style="background:linear-gradient(160deg,var(--ink),var(--ink-3));border-color:var(--ink-3)">
+        <div class="ic" style="background:var(--amber)"><svg width="26" height="26" viewBox="0 0 24 24" fill="#1a1206"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.1 2.2z"/></svg></div>
+        <h3 style="color:var(--sand)">Not Sure Where to Start?</h3>
+        <p style="color:var(--steel)">Tell us your idea. We'll walk the property, talk through options, and give you an honest estimate at no cost.</p>
+        <a href="#contact" style="color:var(--amber);font-family:'Oswald';letter-spacing:1px;font-size:14px;display:inline-block;margin-top:14px">GET STARTED →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Our Work / Gallery ===== -->
+<section id="work" style="background:var(--sand-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Work</span>
+      <h2>Recent Builds Across the Coastal Bend</h2>
+      <p>From elevated coastal homes and custom pools to barndominiums and metal buildings — here's a look at real GT Home Improvements projects.</p>
+    </div>
+    <div class="gallery">
+      <figure class="gphoto" data-cap="Elevated coastal home — Rockport, TX"><img src="assets/gallery/coastal-home-3.jpg" alt="Elevated coastal home built by GT Home Improvements in Rockport, TX" loading="lazy"><figcaption>Elevated Coastal Home</figcaption></figure>
+      <figure class="gphoto" data-cap="Custom pool & deck build"><img src="assets/gallery/pool-deck.jpg" alt="Custom backyard pool and stone deck" loading="lazy"><figcaption>Custom Pool &amp; Deck</figcaption></figure>
+      <figure class="gphoto" data-cap="Finished custom home with fenced yard"><img src="assets/gallery/finished-home-1.jpg" alt="Finished custom home exterior" loading="lazy"><figcaption>Finished Custom Home</figcaption></figure>
+      <figure class="gphoto" data-cap="Barndominium framing — weather-wrapped"><img src="assets/gallery/barndo-frame.jpg" alt="Barndominium under construction" loading="lazy"><figcaption>Barndominium Build</figcaption></figure>
+      <figure class="gphoto" data-cap="Elevated coastal home at dusk"><img src="assets/gallery/elevated-build.jpg" alt="Elevated coastal home on pilings at dusk" loading="lazy"><figcaption>Coastal Home at Dusk</figcaption></figure>
+      <figure class="gphoto" data-cap="Screened pool enclosure & patio"><img src="assets/gallery/pool-screen.jpg" alt="Screened pool enclosure and patio" loading="lazy"><figcaption>Screened Pool</figcaption></figure>
+      <figure class="gphoto" data-cap="Finished metal building with porch"><img src="assets/gallery/metal-building.jpg" alt="Finished metal building" loading="lazy"><figcaption>Metal Building</figcaption></figure>
+      <figure class="gphoto" data-cap="New pool construction"><img src="assets/gallery/pool-build.jpg" alt="New in-ground pool construction" loading="lazy"><figcaption>New Pool Build</figcaption></figure>
+      <figure class="gphoto" data-cap="Barndominium build with pool"><img src="assets/gallery/barndo-pool.jpg" alt="Barndominium build with pool" loading="lazy"><figcaption>Barndo + Pool</figcaption></figure>
+      <figure class="gphoto" data-cap="Custom home & fenced yard"><img src="assets/gallery/finished-home-2.jpg" alt="Finished home with fenced yard" loading="lazy"><figcaption>Custom Home</figcaption></figure>
+      <figure class="gphoto" data-cap="Elevated home framing & stairs"><img src="assets/gallery/framing-detail.jpg" alt="Elevated home framing and stairs" loading="lazy"><figcaption>Framing &amp; Structure</figcaption></figure>
+      <figure class="gphoto" data-cap="Deck & railing carpentry"><img src="assets/gallery/coastal-home-2.jpg" alt="Custom deck and railing carpentry in progress" loading="lazy"><figcaption>Deck &amp; Carpentry</figcaption></figure>
+    </div>
+    <p style="text-align:center;margin-top:24px"><a href="https://www.facebook.com/profile.php?id=61589610066512" target="_blank" rel="noopener" class="btn btn-dark">See More on Facebook</a></p>
+  </div>
+</section>
+
+<!-- ===== Featured Project (real post caption) ===== -->
+<section class="dark" id="featured" style="padding-top:0">
+  <div class="wrap">
+    <div class="featured">
+      <div class="featured-imgs">
+        <img src="assets/gallery/finished-home-1.jpg" alt="2 bed, 2 bath home built by GT Home Improvements" loading="lazy">
+        <img src="assets/gallery/finished-home-2.jpg" alt="Second mother-in-law home on the same property" loading="lazy">
+      </div>
+      <div class="featured-text">
+        <span class="eyebrow">Featured Project</span>
+        <h2>A Project That Shaped Who We Are</h2>
+        <p>"One of the projects that helped shape who we are today. This 2 bed, 2 bath home started as a difficult situation after our neighbor had a fallout with the original contractor. We stepped in, got the project back on track, and eventually helped build a second mother-in-law home on the same property as well.</p>
+        <p>What started as a construction project turned into a lasting friendship — and honestly that means just as much to us as the finished work. We're grateful for every family that trusts us with their home."</p>
+        <p class="attrib">— Raymond Lafreniere, Owner</p>
+        <a href="#contact" class="btn btn-amber">Start Your Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why ===== -->
+<section class="dark" id="why">
+  <div class="wrap">
+    <div class="why-grid">
+      <div>
+        <span class="eyebrow">Why Homeowners Choose GT</span>
+        <h2 style="font-size:clamp(30px,3.6vw,42px);color:var(--sand);margin:12px 0 28px">A Builder You Can Actually Reach</h2>
+        <div class="why-list">
+          <div class="why-item"><div class="num">1</div><div><h4>Owner-Led, Start to Finish</h4><p>Owner Raymond Lafreniere is hands-on at every phase — you're never handed off to a call center.</p></div></div>
+          <div class="why-item"><div class="num">2</div><div><h4>Clear Communication</h4><p>No guessing games. You'll always know what's happening on your project and what comes next.</p></div></div>
+          <div class="why-item"><div class="num">3</div><div><h4>Coastal-Tough Craftsmanship</h4><p>We build for Rockport's wind, salt and sun — materials and methods chosen to last on the Gulf Coast.</p></div></div>
+          <div class="why-item"><div class="num">4</div><div><h4>Respect for Your Home &amp; Time</h4><p>Professional, clean job sites and crews that treat your property like their own.</p></div></div>
+        </div>
+      </div>
+      <div class="why-visual">
+        <div class="big">A+</div>
+        <div class="big-label">BBB Accredited Business</div>
+        <div class="why-stats">
+          <div><b>100%</b><small>Locally Owned</small></div>
+          <div><b>3+ yrs</b><small>In Business</small></div>
+          <div><b>Free</b><small>Estimates</small></div>
+          <div><b>5★</b><small>Quality Standard</small></div>
+        </div>
+        <a href="#contact" class="btn btn-amber" style="width:100%;justify-content:center;margin-top:24px">Talk to Raymond Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Process ===== -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>A Simple, Stress-Free Process</h2>
+      <p>Big projects shouldn't feel overwhelming. Here's how we keep yours moving smoothly.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h4>Free Consultation</h4><p>We meet, walk the site, and listen to exactly what you want to build.</p></div>
+      <div class="step"><div class="n">02</div><h4>Clear Quote &amp; Plan</h4><p>You get a transparent estimate and timeline — no surprises, no hidden fees.</p></div>
+      <div class="step"><div class="n">03</div><h4>Quality Build</h4><p>Our crew gets to work with regular updates and craftsmanship you can count on.</p></div>
+      <div class="step"><div class="n">04</div><h4>Final Walkthrough</h4><p>We walk it together and don't call it done until you're completely satisfied.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Service Area ===== -->
+<section style="padding-top:0" id="area">
+  <div class="wrap">
+    <div class="area">
+      <div>
+        <span class="eyebrow">Proudly Serving</span>
+        <h2>The Texas Coastal Bend</h2>
+        <p>Based in Rockport, we build for homeowners across Aransas County and the surrounding Gulf Coast communities. If you're nearby, let's talk.</p>
+        <div class="area-chips">
+          <span>Rockport</span><span>Fulton</span><span>Aransas County</span><span>Aransas Pass</span><span>Port Aransas</span><span>Ingleside</span><span>Corpus Christi Area</span>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <svg width="160" height="160" viewBox="0 0 24 24" style="opacity:.9"><path fill="#2C8A8C" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#0E1418"/></svg>
+        <p style="color:var(--steel);font-family:'Oswald';letter-spacing:2px;text-transform:uppercase;font-size:14px;margin-top:8px">Rockport, TX 78382</p>
+        <a href="tel:13612054910" class="btn btn-amber" style="margin-top:18px">Call (361) 205-4910</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Reviews ===== -->
+<section class="dark" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What Clients Say</span>
+      <h2 style="color:var(--sand)">Trusted by Coastal Bend Homeowners</h2>
+      <p>Real craftsmanship and real communication — here's what it's like to build with GT.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>"Raymond and his crew kept us in the loop the whole way through our remodel. Clean work, fair price, and they actually showed up when they said they would."</p>
+        <div class="who"><div class="av">M</div><div><b>Sample — replace</b><small>Rockport, TX</small></div></div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>"We hired GT for our new build and couldn't be happier. They treated our home like it was their own and the quality speaks for itself."</p>
+        <div class="who"><div class="av">J</div><div><b>Sample — replace</b><small>Fulton, TX</small></div></div>
+      </div>
+      <div class="rev">
+        <div class="stars">★★★★★</div>
+        <p>"Honest, professional, and great to work with. They walked us through every decision. Highly recommend for anyone on the coast."</p>
+        <div class="who"><div class="av">D</div><div><b>Sample — replace</b><small>Aransas County, TX</small></div></div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--steel-dim);font-size:13px;margin-top:24px">Reviews shown are placeholders — swap in real customer testimonials before launch.</p>
+  </div>
+</section>
+
+<!-- ===== CTA band ===== -->
+<section style="padding-bottom:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Ready to Build Something That Lasts?</h2>
+      <p>Get a free, no-pressure estimate from a local builder who picks up the phone.</p>
+      <a href="#contact" class="btn btn-dark">Get My Free Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="dark" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">Get In Touch</span>
+        <h2>Let's Talk About Your Project</h2>
+        <p>Fill out the form or give us a call. We'll get back to you within one business day with the next steps.</p>
+        <div class="ci-item">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.1 2.2z"/></svg></div>
+          <div><a href="tel:13612054910"><b>(361) 205-4910</b></a><small>Mon–Sat, 8am–6pm</small></div>
+        </div>
+        <div class="ci-item">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+          <div><a href="mailto:ray@gthi.net"><b>ray@gthi.net</b></a><small>Email us anytime</small></div>
+        </div>
+        <div class="ci-item">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg></div>
+          <div><b>Rockport, TX 78382</b><small>Serving the Coastal Bend</small></div>
+        </div>
+        <div class="ci-item">
+          <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg></div>
+          <div><b>BBB A+ Accredited</b><small>Licensed &amp; Insured General Contractor</small></div>
+        </div>
+        <a href="https://www.facebook.com/profile.php?id=61589610066512" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top:8px">Follow Us on Facebook</a>
+      </div>
+
+      <div class="form-card">
+        <h3>Request Your Free Quote</h3>
+        <p class="fsub">Tell us a little about your project — it only takes a minute.</p>
+        <form name="quote-main" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="quote-main" />
+          <input type="hidden" name="source" value="GT Home Improvements - Main Contact Form" />
+          <p style="display:none"><label>Don't fill this out: <input name="bot-field" /></label></p>
+          <div class="frow">
+            <div class="field"><label>First Name</label><input type="text" name="first_name" required /></div>
+            <div class="field"><label>Last Name</label><input type="text" name="last_name" required /></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label>Phone</label><input type="tel" name="phone" required /></div>
+            <div class="field"><label>Email</label><input type="email" name="email" /></div>
+          </div>
+          <div class="field">
+            <label>Project Type</label>
+            <select name="project_type" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option>Custom Home</option>
+              <option>New Construction</option>
+              <option>Remodel / Renovation</option>
+              <option>Metal Building</option>
+              <option>Barndominium</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="field"><label>Project Details</label><textarea name="message" placeholder="Tell us what you'd like to build, your location, and a rough timeline…"></textarea></div>
+          <button type="submit" class="btn btn-amber">Send My Request</button>
+          <p class="fineprint">By submitting, you agree to be contacted about your project. We never share your info.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.jpg" alt="GT Home Improvements" />
+        <p>G. T. Home Improvements, LLC — a locally owned construction and contracting company building custom homes, remodels and metal structures across the Texas Coastal Bend.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Custom Homes</a></li>
+          <li><a href="#services">New Construction</a></li>
+          <li><a href="#services">Remodels &amp; Renovations</a></li>
+          <li><a href="#services">Metal Buildings</a></li>
+          <li><a href="#services">Barndominiums</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:13612054910">(361) 205-4910</a></li>
+          <li><a href="mailto:ray@gthi.net">ray@gthi.net</a></li>
+          <li><a href="#area">Rockport, TX 78382</a></li>
+          <li><a href="#contact">Request a Free Quote</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61589610066512" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> G. T. Home Improvements, LLC. All rights reserved.</span>
+      <span class="bbb">★ BBB A+ Accredited Business • Owner: Raymond Lafreniere</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Sticky mobile call bar ===== -->
+<div class="callbar">
+  <a href="tel:13612054910" class="c1">Call Now</a>
+  <a href="#contact" class="c2">Free Quote</a>
+</div>
+
+<!-- ===== Lightbox ===== -->
+<div class="lb" id="lb">
+  <button class="x" id="lbX" aria-label="Close">&times;</button>
+  <button class="nav-btn prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+  <img id="lbImg" src="" alt="" />
+  <div class="cap" id="lbCap"></div>
+  <button class="nav-btn next" id="lbNext" aria-label="Next">&#8250;</button>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){m.classList.toggle('open')});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});
+
+  // Lightbox
+  var photos=[].slice.call(document.querySelectorAll('.gphoto')),
+      lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),
+      lbCap=document.getElementById('lbCap'),idx=0;
+  function show(i){idx=(i+photos.length)%photos.length;var f=photos[idx];
+    lbImg.src=f.querySelector('img').src;lbCap.textContent=f.getAttribute('data-cap')||'';}
+  photos.forEach(function(f,i){f.addEventListener('click',function(){show(i);lb.classList.add('open')})});
+  function close(){lb.classList.remove('open')}
+  document.getElementById('lbX').addEventListener('click',close);
+  document.getElementById('lbNext').addEventListener('click',function(e){e.stopPropagation();show(idx+1)});
+  document.getElementById('lbPrev').addEventListener('click',function(e){e.stopPropagation();show(idx-1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')close();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+</script>
+</body>
+</html>
